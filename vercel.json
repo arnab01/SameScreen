@@ -1,0 +1,1 @@
+{ "rewrites": [{ "source": "/poster/:file", "destination": "https://image.tmdb.org/t/p/w92/:file" }] }

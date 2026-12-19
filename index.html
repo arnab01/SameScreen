@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find movies and shows your whole group can stream together, even from different countries.">
+  <title>SameScreen</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SameScreen</h1>
+    <button id="share" class="link">Copy group link</button>
+  </header>
+  <p>Find movies and shows you can all stream, even from different countries.</p>
+  <p id="demoNote" hidden>Sample data with made-up titles. Real titles appear once the TMDB key is set up.</p>
+
+  <div class="layout">
+    <!-- The group: one ticket per person -->
+    <section>
+      <h2>Who's watching</h2>
+      <div id="people"></div>
+      <p id="shared"></p>
+    </section>
+
+    <!-- The two things you can do -->
+    <section>
+      <nav>
+        <button id="tabCheck" aria-pressed="true">Check a title</button>
+        <button id="tabFind" aria-pressed="false">Find something for us</button>
+      </nav>
+      <form id="checkPanel">
+        <input id="query" type="search" placeholder="Movie or show name" aria-label="Movie or show name">
+        <button class="primary">Search</button>
+      </form>
+      <div id="findPanel" hidden>
+        <button id="findMovies" class="primary">Movies</button>
+        <button id="findShows" class="primary">Shows</button>
+      </div>
+      <main id="results" aria-live="polite"></main>
+    </section>
+  </div>
+
+  <footer>Streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
+
+  <script src="services.js"></script>
+  <script src="demo.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
